@@ -1,0 +1,44 @@
+/* :root{
+    --primarycolor:red;
+    --calign :center;
+    --bg-color:blue;
+    --shadow: 0 0 10px
+    --width:300px;
+    --font-size-50 : 50px; */
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.div{
+    width: 300px;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0 0 10px darkorchid;
+    margin: 100px auto;
+    text-align: center;
+    transition-duration: 5s;
+    transition-delay: 2s;
+    transition: width 2s 0s ease,color 10s os;
+}
+.div h1, .div p{
+    margin-bottom: 20]px;
+    text-align : center initial;
+
+   
+}
+.div i{
+margin: 0 8px;
+font-size: 26px;
+}
+.div:hover{
+    color: white;
+    background-color: darkorchid;
+    width:350px
+
+}
+.div:hover i{
+    color: white;
+}
